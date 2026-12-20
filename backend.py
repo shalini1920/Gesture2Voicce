@@ -53,9 +53,9 @@ app = FastAPI(title="Gesture2Voice API")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
-        "http://localhost:5173",
-        "https://YOUR-FRONTEND-NAME.onrender.com"
-    ],
+    "http://localhost:5173",
+    "https://gesture2voice-frontend.onrender.com"
+],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
