@@ -14,7 +14,7 @@ from collections import deque
 # CONFIGURATION
 # =====================================
 
-MODEL_PATH = "gesture_model_v2.keras"
+MODEL_PATH = "gesture_model_v2_compatible.h5"
 
 SEQUENCE_LENGTH = 20
 FEATURES = 126
@@ -52,7 +52,10 @@ app = FastAPI(title="Gesture2Voice API")
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://YOUR-FRONTEND-NAME.onrender.com"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
