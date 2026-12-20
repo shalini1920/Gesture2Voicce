@@ -1,0 +1,9 @@
+﻿venv/
+__pycache__/
+.vscode/
+frontend/
+Dataset/
+Dataset_New/
+*.pyc
+gesture_model.h5
+gesture_model_retrained.keras
